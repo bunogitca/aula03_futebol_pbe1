@@ -1,0 +1,23 @@
+[
+    {
+        "id":1,
+        "nome":"ficticios fc",
+        "vitorias":17,
+        "empates":8,
+        "derrotas":2
+    },
+    {
+        "id":2,
+        "nome":"batutinhas fc",
+        "vitorias":670,
+        "empates":67,
+        "derrotas":76
+    },
+    {
+        "id":3,
+        "nome":"carlosbog fc",
+        "vitorias":79,
+        "empates":3,
+        "derrotas":90
+    }
+]
